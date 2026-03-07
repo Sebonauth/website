@@ -1,6 +1,6 @@
 # Personal site starter
 
-Static one-page portfolio inspired by `jackfriks.com`, built to work on GitHub Pages without a build step.
+Static one-page portfolio, built to work on GitHub Pages without a build step.
 
 ## Edit your content
 
