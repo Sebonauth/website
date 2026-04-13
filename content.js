@@ -34,6 +34,12 @@ window.siteContent = {
           url: "https://www.research-cast.com/"
         },
         {
+          emoji: "◔",
+          title: "todonotodo",
+          blurb: "smart habit tracker, coming soon",
+          url: ""
+        },
+        {
           emoji: "◌",
           title: "tardigrade",
           blurb: "tutoring app for students, coming soon",
